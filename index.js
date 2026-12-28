@@ -6,7 +6,7 @@ import makeWASocket, { useMultiFileAuthState, DisconnectReason, fetchLatestBaile
 import pino from 'pino'
 import sharp from 'sharp'
 
-const NUMBER = '923001234567' // <-- APNA NUMBER
+const NUMBER = '923298298126' // <-- APNA NUMBER
 const FOOTER = '\n\n> Powered by Qazi Tayyib'
 
 // ---------- Helper: kisi API se data lana ----------
