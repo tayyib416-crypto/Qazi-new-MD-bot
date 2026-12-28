@@ -1,20 +1,5 @@
-{
-  "name": "qazi-new-md-bot",
-  "version": "2.0.0",
-  "description": "Qazi New MD Bot - WhatsApp Bot powered by Qazi Tayyib",
-  "author": "Qazi Tayyib",
-  "license": "MIT",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "dependencies": {
-    "@whiskeysockets/baileys": "latest",
-    "pino": "latest",
-    "sharp": "latest"
-  }
+"dependencies": {
+  "@whiskeysockets/baileys": "latest",
+  "pino": "latest",
+  "sharp": "latest"
 }
